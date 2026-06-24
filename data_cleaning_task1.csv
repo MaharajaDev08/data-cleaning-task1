@@ -1,0 +1,5 @@
+﻿ID,NAME,EMAIL,AGE,COUNTRY
+1,Alice,alice@gmail.com,30,USA
+2,Bob,bob@gmail.com,25,UK
+4,Carol,unknown@email.com,22,Canada
+5,Dave,invalid,0,USA
